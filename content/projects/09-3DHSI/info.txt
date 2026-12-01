@@ -1,0 +1,8 @@
+Title: Close-range 3D-hyperspectral imaging 
+Label: 3DHSI 
+Summary: Tecnología 3D con información espectral desde reconstrucción y fusion.
+Technologies: 3DGS · NeRF · MVS · Pika-L
+Order: 9
+Placeholder: 3DHSI
+Cover: 1.gif
+

@@ -594,6 +594,11 @@ window.PORTFOLIO_DATA = {
           "name": "2.gif"
         },
         {
+          "src": "content/projects/09-3DHSI/media/3.gif",
+          "type": "image",
+          "name": "3.gif"
+        },
+        {
           "src": "content/projects/09-3DHSI/media/4.gif",
           "type": "image",
           "name": "4.gif"

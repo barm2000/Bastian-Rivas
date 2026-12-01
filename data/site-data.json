@@ -465,9 +465,34 @@
       "technologies": "PIV · LSPIV · PTV · Vectores de velocidad",
       "order": 7,
       "placeholder": "RV",
-      "cover": null,
+      "cover": {
+        "src": "content/projects/07-RiverVision/media/RiverVision_icono.png",
+        "type": "image",
+        "name": "RiverVision_icono.png"
+      },
       "folder": "07-RiverVision",
-      "media": [],
+      "media": [
+        {
+          "src": "content/projects/07-RiverVision/media/image2.png",
+          "type": "image",
+          "name": "image2.png"
+        },
+        {
+          "src": "content/projects/07-RiverVision/media/image3.mp4",
+          "type": "video",
+          "name": "image3.mp4"
+        },
+        {
+          "src": "content/projects/07-RiverVision/media/image4.png",
+          "type": "image",
+          "name": "image4.png"
+        },
+        {
+          "src": "content/projects/07-RiverVision/media/RiverVision_icono.png",
+          "type": "image",
+          "name": "RiverVision_icono.png"
+        }
+      ],
       "relatedLinks": []
     },
     {

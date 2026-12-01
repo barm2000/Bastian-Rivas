@@ -465,19 +465,9 @@ window.PORTFOLIO_DATA = {
       "technologies": "PIV · LSPIV · PTV · Vectores de velocidad",
       "order": 7,
       "placeholder": "RV",
-      "cover": {
-        "src": "content/projects/07-RiverVision/RiverVision_icono.png",
-        "type": "image",
-        "name": "RiverVision_icono.png"
-      },
+      "cover": null,
       "folder": "07-RiverVision",
-      "media": [
-        {
-          "src": "content/projects/07-RiverVision/RiverVision_icono.png",
-          "type": "image",
-          "name": "RiverVision_icono.png"
-        }
-      ],
+      "media": [],
       "relatedLinks": []
     },
     {

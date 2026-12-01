@@ -568,6 +568,33 @@
         }
       ],
       "relatedTitle": "Difusión y vinculación"
+    },
+    {
+      "title": "Close-range 3D-hyperspectral imaging",
+      "label": "3DHSI",
+      "summary": "Tecnología 3D con información espectral desde reconstrucción y fusion.",
+      "technologies": "3DGS · NeRF · MVS · Pika-L",
+      "order": 9,
+      "placeholder": "3DHSI",
+      "cover": {
+        "src": "content/projects/09-3DHSI/media/1.gif",
+        "type": "image",
+        "name": "1.gif"
+      },
+      "folder": "09-3DHSI",
+      "media": [
+        {
+          "src": "content/projects/09-3DHSI/media/1.gif",
+          "type": "image",
+          "name": "1.gif"
+        },
+        {
+          "src": "content/projects/09-3DHSI/media/2.gif",
+          "type": "image",
+          "name": "2.gif"
+        }
+      ],
+      "relatedLinks": []
     }
   ],
   "production": [
